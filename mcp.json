@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "sulusvoice": {
+      "type": "streamable-http",
+      "url": "https://app.sulus.ai/mcp/sulus-customers"
+    },
+    "sulus-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.sulus.ai/mcp/sulus-docs-public"
+    }
+  }
+}

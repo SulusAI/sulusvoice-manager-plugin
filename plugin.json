@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "sulusvoice-manager",
+  "version": "1.0.4",
+  "description": "Review calls, fix issues, update routing, and get weekly reports for your SulusVoice assistants. Ask your default agent to set up SulusVoice Manager, add the SulusVoice and Sulus Docs connections on that agent, then say start setup in it.",
+  "author": {
+    "name": "Sulus",
+    "url": "https://sulus.ai"
+  },
+  "homepage": "https://sulus.ai",
+  "repository": "https://github.com/SulusAI/sulusvoice-manager-plugin"
+}
